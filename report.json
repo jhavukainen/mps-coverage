@@ -2,16 +2,16 @@
   "summary": {
     "A_core_gap": 1,
     "B_missing_op": 98,
-    "B_decomp_fail": 21,
-    "C_dtype_partial": 188,
+    "B_decomp_fail": 20,
+    "C_dtype_partial": 189,
     "D_backward_gap": 18,
     "total_ops": 3630,
-    "native_mps": 946,
+    "native_mps": 949,
     "core_total": 193,
     "X_registered_xfail": 11,
     "open_gaps": 326,
     "device_specific_excluded": 110,
-    "pruned_not_ops": 13,
+    "pruned_not_ops": 12,
     "xfail_dtype_partial": 1,
     "xfail_untested_followup": 6,
     "backward_unclassified": 0,
@@ -928,13 +928,6 @@
       "cat": "B'",
       "subsystem": "dense",
       "note": "composite; decomposition needs aten::rrelu_with_noise (no MPS registration)",
-      "variant_only": false
-    },
-    {
-      "op": "nn.functional.scaled_dot_product_attention",
-      "cat": "B'",
-      "subsystem": "dense",
-      "note": "composite; decomposition needs a missing MPS primitive (no MPS registration)",
       "variant_only": false
     },
     {
@@ -2016,6 +2009,13 @@
       "variant_only": false
     },
     {
+      "op": "nn.functional.scaled_dot_product_attention",
+      "cat": "C",
+      "subsystem": "dense",
+      "note": "fails on dtypes: complex64",
+      "variant_only": false
+    },
+    {
       "op": "nn.functional.selu",
       "cat": "C",
       "subsystem": "dense",
@@ -2835,10 +2835,6 @@
     },
     {
       "op": "aten::_fused_adagrad_.tensor_lr",
-      "kind": "not_a_real_op"
-    },
-    {
-      "op": "aten::_fused_sdp_choice",
       "kind": "not_a_real_op"
     },
     {
@@ -5675,14 +5671,12 @@
       "missing": []
     },
     "nn.functional.scaled_dot_product_attention": {
-      "passed": [],
-      "notimpl": [
+      "passed": [
         "torch.float32",
         "torch.float16",
-        "torch.bfloat16",
-        "torch.int64",
-        "torch.int32",
-        "torch.bool",
+        "torch.bfloat16"
+      ],
+      "notimpl": [
         "torch.complex64"
       ],
       "missing": []
@@ -11180,8 +11174,8 @@
     "masked.logsumexp": "ok"
   },
   "meta": {
-    "torch": "2.16.0.dev20261127",
-    "git": "e603b97c7ee0ca79dd3880c6eb84033f0eff2f77",
-    "date": "2026-11-27 16:01 UTC"
+    "torch": "2.16.0.dev20261128",
+    "git": "ddee8aabc7a198636608327b97471dc6f767120c",
+    "date": "2026-11-28 16:02 UTC"
   }
 }
