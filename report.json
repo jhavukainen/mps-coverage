@@ -1,15 +1,15 @@
 {
   "summary": {
     "A_core_gap": 1,
-    "B_missing_op": 98,
+    "B_missing_op": 99,
     "B_decomp_fail": 20,
     "C_dtype_partial": 189,
     "D_backward_gap": 18,
-    "total_ops": 3630,
+    "total_ops": 3633,
     "native_mps": 949,
     "core_total": 193,
     "X_registered_xfail": 11,
-    "open_gaps": 326,
+    "open_gaps": 327,
     "device_specific_excluded": 110,
     "pruned_not_ops": 12,
     "xfail_dtype_partial": 1,
@@ -246,6 +246,13 @@
     },
     {
       "op": "aten::_philox_normal_",
+      "cat": "B",
+      "subsystem": "dense",
+      "note": "has a CPU op, no MPS registration",
+      "variant_only": false
+    },
+    {
+      "op": "aten::_philox_normal_.Tensor",
       "cat": "B",
       "subsystem": "dense",
       "note": "has a CPU op, no MPS registration",
@@ -11174,8 +11181,8 @@
     "masked.logsumexp": "ok"
   },
   "meta": {
-    "torch": "2.17.0.dev20261201",
-    "git": "1776997c771aabca59d7fa645ff5bc134f7916ba",
-    "date": "2026-12-02 16:07 UTC"
+    "torch": "2.17.0.dev20261203",
+    "git": "05929eeea0cdee9514cacf43f59c3356fcbc0ef5",
+    "date": "2026-12-03 16:01 UTC"
   }
 }
