@@ -6,7 +6,7 @@
     "C_dtype_partial": 189,
     "D_backward_gap": 18,
     "total_ops": 3633,
-    "native_mps": 949,
+    "native_mps": 948,
     "core_total": 193,
     "X_registered_xfail": 11,
     "open_gaps": 327,
@@ -11181,8 +11181,8 @@
     "masked.logsumexp": "ok"
   },
   "meta": {
-    "torch": "2.17.0.dev20261206",
-    "git": "a97f61600eaec076e44a43e71a1582b4ca086416",
-    "date": "2026-12-06 16:01 UTC"
+    "torch": "2.17.0.dev20261207",
+    "git": "8887a55c4e11f81c752e126a6ba104880cb04fca",
+    "date": "2026-12-07 16:01 UTC"
   }
 }
