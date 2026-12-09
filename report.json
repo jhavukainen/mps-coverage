@@ -11181,8 +11181,8 @@
     "masked.logsumexp": "ok"
   },
   "meta": {
-    "torch": "2.17.0.dev20261208",
-    "git": "bdcc6be40635ffb4aba2fe0739e856c09ad20736",
-    "date": "2026-12-08 16:01 UTC"
+    "torch": "2.17.0.dev20261209",
+    "git": "bb6a67499572a6101c53a0e26cb0f0df45793794",
+    "date": "2026-12-09 16:01 UTC"
   }
 }
