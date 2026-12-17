@@ -1,21 +1,21 @@
 {
   "summary": {
     "A_core_gap": 1,
-    "B_missing_op": 99,
-    "B_decomp_fail": 20,
-    "C_dtype_partial": 189,
+    "B_missing_op": 101,
+    "B_decomp_fail": 21,
+    "C_dtype_partial": 188,
     "D_backward_gap": 18,
-    "total_ops": 3636,
+    "total_ops": 3639,
     "native_mps": 948,
     "core_total": 193,
     "X_registered_xfail": 11,
-    "open_gaps": 327,
+    "open_gaps": 329,
     "device_specific_excluded": 110,
     "pruned_not_ops": 12,
     "xfail_dtype_partial": 1,
     "xfail_untested_followup": 6,
     "backward_unclassified": 0,
-    "opinfo_forward_tested": 624,
+    "opinfo_forward_tested": 625,
     "denylist_stale": [],
     "xfail_map_empty": false
   },
@@ -224,6 +224,13 @@
       "variant_only": false
     },
     {
+      "op": "aten::_philox_dropout",
+      "cat": "B",
+      "subsystem": "dense",
+      "note": "has a CPU op, no MPS registration",
+      "variant_only": false
+    },
+    {
       "op": "aten::_philox_key_fold_in",
       "cat": "B",
       "subsystem": "dense",
@@ -302,6 +309,13 @@
     },
     {
       "op": "aten::_spdiags",
+      "cat": "B",
+      "subsystem": "dense",
+      "note": "has a CPU op, no MPS registration",
+      "variant_only": false
+    },
+    {
+      "op": "aten::_to_dtype_rounded.out",
       "cat": "B",
       "subsystem": "dense",
       "note": "has a CPU op, no MPS registration",
@@ -837,6 +851,13 @@
       "cat": "D",
       "subsystem": "dense",
       "note": "backward op: has a CPU registration, no MPS registration",
+      "variant_only": false
+    },
+    {
+      "op": "_to_dtype_rounded",
+      "cat": "B'",
+      "subsystem": "dense",
+      "note": "composite; decomposition needs aten::_to_dtype_rounded.out (no MPS registration)",
       "variant_only": false
     },
     {
@@ -2118,13 +2139,6 @@
       "cat": "C",
       "subsystem": "dense",
       "note": "fails on dtypes: int64, int32, bool",
-      "variant_only": false
-    },
-    {
-      "op": "pca_lowrank",
-      "cat": "C",
-      "subsystem": "dense",
-      "note": "fails on dtypes: int64, int32, bool, complex64",
       "variant_only": false
     },
     {
@@ -5864,6 +5878,17 @@
       "notimpl": [],
       "missing": []
     },
+    "_to_dtype_rounded": {
+      "passed": [],
+      "notimpl": [
+        "torch.float32",
+        "torch.float16",
+        "torch.bfloat16"
+      ],
+      "missing": [
+        "aten::_to_dtype_rounded.out"
+      ]
+    },
     "topk": {
       "passed": [
         "torch.float32",
@@ -6879,12 +6904,7 @@
       "passed": [
         "torch.float32"
       ],
-      "notimpl": [
-        "torch.int64",
-        "torch.int32",
-        "torch.bool",
-        "torch.complex64"
-      ],
+      "notimpl": [],
       "missing": []
     },
     "polar": {
@@ -10883,6 +10903,7 @@
     "nn.functional.triplet_margin_with_distance_loss": "ok",
     "nextafter": "ok",
     "to": "float64_unsupported",
+    "_to_dtype_rounded": "fwd_gap",
     "topk": "ok",
     "nn.functional.batch_norm": "ok",
     "nn.functional.binary_cross_entropy": "ok",
@@ -11181,8 +11202,8 @@
     "masked.logsumexp": "ok"
   },
   "meta": {
-    "torch": "2.17.0.dev20261214",
-    "git": "71fe568e1939e6743f1e06b1c326fa9a87ae026c",
-    "date": "2026-12-14 16:01 UTC"
+    "torch": "2.17.0.dev20261217",
+    "git": "27d93724097bed46853b0c41f829f9a14ad56086",
+    "date": "2026-12-17 16:01 UTC"
   }
 }
