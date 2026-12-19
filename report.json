@@ -5,13 +5,13 @@
     "B_decomp_fail": 21,
     "C_dtype_partial": 188,
     "D_backward_gap": 18,
-    "total_ops": 3639,
+    "total_ops": 3640,
     "native_mps": 948,
     "core_total": 193,
     "X_registered_xfail": 11,
     "open_gaps": 329,
     "device_specific_excluded": 110,
-    "pruned_not_ops": 12,
+    "pruned_not_ops": 13,
     "xfail_dtype_partial": 1,
     "xfail_untested_followup": 6,
     "backward_unclassified": 0,
@@ -2880,6 +2880,10 @@
     },
     {
       "op": "aten::_test_optional_intlist",
+      "kind": "not_a_real_op"
+    },
+    {
+      "op": "aten::_test_optional_tensorlist",
       "kind": "not_a_real_op"
     },
     {
@@ -11202,8 +11206,8 @@
     "masked.logsumexp": "ok"
   },
   "meta": {
-    "torch": "2.17.0.dev20261218",
-    "git": "46bfacc87b618c3d2f8e7fa63793c0f059c06203",
-    "date": "2026-12-18 16:01 UTC"
+    "torch": "2.17.0.dev20261219",
+    "git": "56ab7384fcdef4cbae6540d23cfcf693405aa998",
+    "date": "2026-12-19 16:01 UTC"
   }
 }
