@@ -6,11 +6,11 @@
     "C_dtype_partial": 188,
     "D_backward_gap": 18,
     "total_ops": 3640,
-    "native_mps": 948,
+    "native_mps": 968,
     "core_total": 193,
     "X_registered_xfail": 11,
     "open_gaps": 329,
-    "device_specific_excluded": 110,
+    "device_specific_excluded": 90,
     "pruned_not_ops": 13,
     "xfail_dtype_partial": 1,
     "xfail_untested_followup": 6,
@@ -2467,91 +2467,11 @@
       "kind": "device_specific"
     },
     {
-      "op": "c10d::_allgather_base_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::_reduce_scatter_base_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::allgather_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::allgather_coalesced_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::allgather_into_tensor_coalesced_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::allreduce_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::allreduce_coalesced_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::alltoall_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::alltoall_base_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::barrier",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::broadcast_",
-      "kind": "device_specific"
-    },
-    {
       "op": "c10d::check_for_nan",
       "kind": "device_specific"
     },
     {
-      "op": "c10d::gather_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::gather_into_tensor_",
-      "kind": "device_specific"
-    },
-    {
       "op": "c10d::monitored_barrier_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::recv_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::recv_any_source_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::reduce_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::reduce_scatter_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::reduce_scatter_tensor_coalesced_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::scatter_",
-      "kind": "device_specific"
-    },
-    {
-      "op": "c10d::send",
       "kind": "device_specific"
     },
     {
@@ -11206,8 +11126,8 @@
     "masked.logsumexp": "ok"
   },
   "meta": {
-    "torch": "2.17.0.dev20261219",
-    "git": "56ab7384fcdef4cbae6540d23cfcf693405aa998",
-    "date": "2026-12-19 16:01 UTC"
+    "torch": "2.17.0.dev20261220",
+    "git": "7eb31535b24be0c435034e389c5b9768577abb12",
+    "date": "2026-12-20 16:01 UTC"
   }
 }
